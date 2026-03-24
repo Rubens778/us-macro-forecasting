@@ -1,0 +1,17 @@
+{
+  "RandomForest_Tuned": {
+    "max_depth": 8,
+    "max_features": "sqrt",
+    "min_samples_leaf": 5,
+    "min_samples_split": 5,
+    "n_estimators": 200
+  },
+  "GradientBoosting_Tuned": {
+    "learning_rate": 0.05,
+    "max_depth": 2,
+    "min_samples_leaf": 5,
+    "min_samples_split": 5,
+    "n_estimators": 400,
+    "subsample": 0.8
+  }
+}

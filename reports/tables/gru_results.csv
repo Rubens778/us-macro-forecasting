@@ -1,0 +1,2 @@
+Model,Validation_MAE,Validation_RMSE,Validation_Directional_Accuracy,Test_MAE,Test_RMSE,Test_Directional_Accuracy
+GRU_12M_TargetScaled,1.096384048461914,2.4101574420928955,0.625,0.4574343264102936,0.595976710319519,0.4583333333333333
