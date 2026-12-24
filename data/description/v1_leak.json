@@ -1,0 +1,77 @@
+{
+  "folds": 17,
+  "results": [
+    {
+      "forecast": "forest, features chosen on all rows (version 1)",
+      "seed": 42,
+      "mean_fold_rmse": 0.897,
+      "direction_right": 0.6324
+    },
+    {
+      "forecast": "forest, features chosen inside each fold",
+      "seed": 42,
+      "mean_fold_rmse": 0.9703,
+      "direction_right": 0.5245
+    },
+    {
+      "forecast": "forest, features chosen on all rows (version 1)",
+      "seed": 0,
+      "mean_fold_rmse": 0.9047,
+      "direction_right": 0.6152
+    },
+    {
+      "forecast": "forest, features chosen inside each fold",
+      "seed": 0,
+      "mean_fold_rmse": 0.9689,
+      "direction_right": 0.5441
+    },
+    {
+      "forecast": "forest, features chosen on all rows (version 1)",
+      "seed": 1,
+      "mean_fold_rmse": 0.9027,
+      "direction_right": 0.6422
+    },
+    {
+      "forecast": "forest, features chosen inside each fold",
+      "seed": 1,
+      "mean_fold_rmse": 0.9776,
+      "direction_right": 0.5637
+    },
+    {
+      "forecast": "forest, features chosen on all rows (version 1)",
+      "seed": 2,
+      "mean_fold_rmse": 0.9017,
+      "direction_right": 0.6176
+    },
+    {
+      "forecast": "forest, features chosen inside each fold",
+      "seed": 2,
+      "mean_fold_rmse": 0.9852,
+      "direction_right": 0.549
+    },
+    {
+      "forecast": "forest, features chosen on all rows (version 1)",
+      "seed": 3,
+      "mean_fold_rmse": 0.8995,
+      "direction_right": 0.6348
+    },
+    {
+      "forecast": "forest, features chosen inside each fold",
+      "seed": 3,
+      "mean_fold_rmse": 0.9719,
+      "direction_right": 0.527
+    },
+    {
+      "forecast": "constant: mean of the training months",
+      "seed": "-",
+      "mean_fold_rmse": 0.935,
+      "direction_right": 0.5858
+    },
+    {
+      "forecast": "always up",
+      "seed": "-",
+      "mean_fold_rmse": null,
+      "direction_right": 0.5858
+    }
+  ]
+}
