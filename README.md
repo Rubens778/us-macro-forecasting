@@ -75,7 +75,7 @@ The combination against the autoregression, at all horizons:
 - **Target.** Growth of industrial production over the next 1, 3, 6 and 12 months, in annualised points. The true value is the third published figure.
 - **Forecasts.** A new forecast every month. All models are fitted again each time, on all months published by then.
 - **Predictors.** 22 series at first, 29 from November 1998: production, capacity, jobs, hours, housing, money, interest rates, prices, consumption and a business survey.
-- **Extreme values.** 2020 was not left out. Extreme inputs are cut at limits taken from the training months, for all models. This also helps the autoregression: without it, its error in the test would be about 11% higher.
+- **Extreme values.** 2020 was not left out. Extreme inputs are cut at limits taken from the training months, for all models. The rule also helps the autoregression.
 - **Choice.** The [plan](EXPERIMENT_PLAN.md) fixed the models, the rule for the headline model and the statistical test before any score. One rule about early rows was added when the first run stopped, see "Changes" there. The choice was frozen with checksums in [results/frozen.json](results/frozen.json) and committed. Then the test was run once.
 - **Leak test.** All numbers published after the forecast date are replaced by random ones. No forecast changes.
 - **p-value.** Diebold-Mariano test with the small-sample correction of Harvey, Leybourne and Newbold.
