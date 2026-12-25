@@ -37,9 +37,6 @@ All models are fitted again at every forecast date, on all rows published by the
   order, and the h rows next to each block are left out, because their targets overlap with it.
 - **Tree settings are fixed here** and not tuned. The data have 180 to 600 rows, too few to tune many settings.
 - No neural networks, for the same reason.
-- **Rows.** `ar` and `mean` use every row with 12 growth rates. `ridge`, `enet`, `forest` and `boosting` use every row with all predictors and
-  their 2 lags. `factor` uses the rows in both groups. *Added on 2026-12-25, before any score was computed: the production files of
-  1997 and 1998 start later, so the two groups differ by a few early rows there. The first run stopped at these dates.*
 
 ## Rules for extreme values, the same for all models
 Decided now because the test period contains 2020. They use training rows only.
@@ -67,3 +64,8 @@ A gain of 0 to 8% at h = 1 and 3, little or none at 6 and 12, and a test period 
 result, and the README says so.
 
 ## Changes
+- **25 December 2026, rows of the factor model.** `ar` and `mean` use every row with 12 growth rates. `ridge`, `enet`, `forest` and `boosting` use every
+  row with all predictors and their 2 lags. `factor` uses the rows in both groups. Reason: the production files of 1997 and 1998 start later, so the two
+  groups differ by a few early rows there, and the first development run stopped at these dates. No score had been computed. This change was committed together with
+  the development scores (e35cb36), so the git history alone does not prove that it came first. It was made before the test.
+- **Trees of the random forest.** They were lowered from 200 to 100 per seed to save time, before this plan was first committed and before any score.

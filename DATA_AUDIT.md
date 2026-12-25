@@ -69,7 +69,7 @@ also contained an API key.
 | Problem | Now |
 |---|---|
 | Features chosen on evaluation months | Data step selects and scales nothing. Models must do it inside each window |
-| Weak benchmarks | Constant and autoregressive benchmarks are planned for every table |
+| Weak benchmarks | Zero, constant and autoregressive benchmarks are in every table |
 | Revised data | One vintage per forecast date, from the Philadelphia Fed. A test changes every later number on all 378 development dates, and the features stay identical |
 | Filled target | Targets are never filled. A test checks it |
 | Unclear date | Forecast on the last day of the month. Every series has its own delay |
@@ -77,4 +77,4 @@ also contained an API key.
 | FRED files and key | Files no longer tracked, script with the key removed. **Both remain in the git history, so the key must be revoked** |
 
 The test period is not perfectly untouched: version 1 was evaluated on 2016-2026, and those results were seen before this
-rebuild. No new model has been scored there.
+rebuild. The new models were scored there once, on 25 December 2026, after their choice was frozen.

@@ -47,7 +47,13 @@ def all_scores(forecasts, actuals):
     return t[first + [c for c in t if c not in first]].round(6)
 
 
+def need(folder):
+    if not (ROOT / "data" / "built" / folder / "ipt.parquet").exists():
+        sys.exit("The data are missing. Run first: python scripts/build_dataset.py")
+
+
 def develop(args):
+    need("development")
     dates = [str(v) for v in RealTimeData().forecast_dates()]
     result = backtest.run("development", RealTimeData, dates, args.workers)
     backtest.write_forecasts(RESULTS / "development_forecasts.csv", result)
@@ -84,6 +90,7 @@ def open_test():
 
 
 def test(args):
+    need("test_locked")
     from rtdata.locked import SHUTDOWN_2025, open_test_actuals  # noqa: F401
     if not FROZEN.exists():
         sys.exit("Run freeze first.")

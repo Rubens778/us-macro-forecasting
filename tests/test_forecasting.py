@@ -99,6 +99,15 @@ def test_diebold_mariano():
     assert 0.03 < np.mean(wrong) < 0.08                                       # equal models: about 5% false alarms
 
 
+def test_diebold_mariano_uses_the_autocovariances():
+    """Overlapping targets make neighbouring losses similar. h = 3, by hand."""
+    e = np.convolve(np.random.default_rng(1).normal(size=62), np.ones(3), "valid") + 0.3
+    n, x = len(e), e - e.mean()
+    variance = (x @ x + 2 * x[1:] @ x[:-1] + 2 * x[2:] @ x[:-2]) / n
+    got = scores.diebold_mariano(e, np.zeros(n), 3)
+    assert got["weights"] == "equal" and got["t"] == pytest.approx(e.mean() / np.sqrt(variance / n) * np.sqrt((n - 5 + 6 / n) / n))
+
+
 def test_table_on_invented_forecasts():
     dates = pd.period_range("2000-01", periods=6, freq="M")
     actual = pd.Series([1.0, -1, 2, 3, np.nan, 1], dates)
@@ -118,7 +127,7 @@ def test_touching_a_period():
     assert hit.idxmax() == pd.Period("2020-01", "M") and hit[hit].index[-1] == pd.Period("2021-06", "M")
 
 
-def test_cache_is_tied_to_code_and_data(monkeypatch, tmp_path):
+def test_cache_is_tied_to_code_and_data(monkeypatch, data):
     before = backtest.key("development")
     assert before != backtest.key("test") and before == backtest.key("development")
     monkeypatch.setattr(backtest, "fingerprint", lambda: {"src/forecasting/models.py": "changed"})
