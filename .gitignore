@@ -13,3 +13,6 @@ __pycache__/
 .pytest_cache/
 .venv/
 .env
+
+# Forecasts per date, made again by run_experiment.py
+data/forecast_cache/
