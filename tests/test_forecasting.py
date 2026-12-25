@@ -31,6 +31,15 @@ def test_later_numbers_never_change_a_forecast(data, quick, v, h):
     assert control != clean                                      # the check can fail
 
 
+def test_production_files_that_start_later(data, quick):
+    """In 1997-98 the first rows have the predictors but not yet 12 growth rates."""
+    parts = models.design(data.snapshot("1997-06"), 3)
+    own, wide = parts["own"][3], parts["wide"][3]
+    assert len(wide.difference(own)) > 0
+    f = models.forecast(data.snapshot("1997-06"), 3)
+    assert set(f) == set(models.MODELS) and np.isfinite(list(f.values())).all()
+
+
 def test_blocks_leave_a_gap_of_h_rows():
     for n, h in ((180, 12), (487, 3), (101, 1)):
         checks = [c for _, c in models.blocks(n, h)]
@@ -114,3 +123,14 @@ def test_cache_is_tied_to_code_and_data(monkeypatch, tmp_path):
     assert before != backtest.key("test") and before == backtest.key("development")
     monkeypatch.setattr(backtest, "fingerprint", lambda: {"src/forecasting/models.py": "changed"})
     assert backtest.key("development") != before
+
+
+def test_hindsight_changes_values_but_not_dates(data):
+    from forecasting.hindsight import Hindsight
+    late = Hindsight(data.vintages, data.single, data.last)
+    for v in ("1983-07", "1997-06", "2005-06", "2014-12"):
+        a, b = data.snapshot(v), late.snapshot(v)
+        assert a.T == b.T and a.last_month == b.last_month and list(a.X) == list(b.X) and a.X.index.equals(b.X.index)
+        assert np.isfinite(b.X.iloc[-1]).all()
+        same = a.v == max(data.vintages["ipt"].columns)
+        assert same or not np.allclose(a.X["ip_total"], b.X["ip_total"], equal_nan=True)

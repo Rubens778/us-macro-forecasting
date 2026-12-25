@@ -93,7 +93,8 @@ def penalised(path, Z, y, z, h, grid=None) -> float:
 
 
 def design(snapshot, h: int) -> dict:
-    """Training rows and the forecast row, clipped. Rows are the same for all models except `ar` and `mean`."""
+    """Training rows and the forecast row, clipped. `ar`, `mean` and `factor` use the table "own"
+    (factor: only its rows that are also in "wide"), the others the table "wide"."""
     y = snapshot.y(h)
     own = add_lags(snapshot.X[["ip_total"]], MAX_AR - 1)
     wide = add_lags(snapshot.X, LAGS)
@@ -119,10 +120,11 @@ def forecast(snapshot, h: int) -> dict[str, float]:
     P, p_new = standardise(Z[:, :n], z[None, :n])
     _, _, Vt = np.linalg.svd(P, full_matrices=False)
     F, f_new = P @ Vt[:MAX_FACTORS].T, (p_new @ Vt[:MAX_FACTORS].T)[0]
-    same = own_rows.isin(rows)
-    own = Z_own[same]
-    assert len(own) == len(y) and np.array_equal(y_own[same], y)
-    out["factor"] = best_by_bic((np.column_stack([own[:, :p], F[:, :k]]), np.r_[z_own[:p], f_new[:k]], y)
+    # Vintages of 1997-98 start later, so the first rows have too few growth rates. The factor model uses the rows of both tables.
+    in_wide, in_own = own_rows.isin(rows), rows.isin(own_rows)
+    own, F, y_both = Z_own[in_wide], F[in_own], y[in_own]
+    assert len(own) == len(F) > 0 and np.array_equal(y_own[in_wide], y_both)
+    out["factor"] = best_by_bic((np.column_stack([own[:, :p], F[:, :k]]), np.r_[z_own[:p], f_new[:k]], y_both)
                                 for p in range(1, MAX_AR_FACTOR + 1) for k in range(1, MAX_FACTORS + 1))
 
     out["ridge"] = penalised(ridge_path, Z, y, z, h)

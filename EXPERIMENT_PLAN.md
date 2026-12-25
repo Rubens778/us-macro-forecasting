@@ -37,6 +37,9 @@ All models are fitted again at every forecast date, on all rows published by the
   order, and the h rows next to each block are left out, because their targets overlap with it.
 - **Tree settings are fixed here** and not tuned. The data have 180 to 600 rows, too few to tune many settings.
 - No neural networks, for the same reason.
+- **Rows.** `ar` and `mean` use every row with 12 growth rates. `ridge`, `enet`, `forest` and `boosting` use every row with all predictors and
+  their 2 lags. `factor` uses the rows in both groups. *Added on 2026-12-25, before any score was computed: the production files of
+  1997 and 1998 start later, so the two groups differ by a few early rows there. The first run stopped at these dates.*
 
 ## Rules for extreme values, the same for all models
 Decided now because the test period contains 2020. They use training rows only.
