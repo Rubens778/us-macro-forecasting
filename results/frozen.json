@@ -1,0 +1,90 @@
+{
+ "created": "2026-12-25T11:51:45+00:00",
+ "headline_model": "combination",
+ "headline_horizon": 3,
+ "benchmark": "ar",
+ "settings": {
+  "LAGS": 2,
+  "MAX_AR": 12,
+  "MAX_AR_FACTOR": 6,
+  "MAX_FACTORS": 4,
+  "BLOCKS": 5,
+  "CLIP": 5.0,
+  "SEEDS": [
+   1,
+   2,
+   3
+  ],
+  "ENET_RATIO": 0.5,
+  "ENET_STEPS": 40,
+  "FOREST": {
+   "n_estimators": 100,
+   "max_features": 0.3333333333333333,
+   "min_samples_leaf": 5,
+   "n_jobs": 1
+  },
+  "BOOSTING": {
+   "n_estimators": 200,
+   "learning_rate": 0.03,
+   "num_leaves": 7,
+   "min_child_samples": 20,
+   "subsample": 0.7,
+   "subsample_freq": 1,
+   "colsample_bytree": 0.5,
+   "n_jobs": 1,
+   "verbose": -1,
+   "deterministic": true,
+   "force_row_wise": true
+  },
+  "PARTS": [
+   "mean",
+   "ar",
+   "factor",
+   "ridge",
+   "enet",
+   "forest",
+   "boosting"
+  ]
+ },
+ "ridge_grid": [
+  0.1,
+  0.1778279410038923,
+  0.31622776601683794,
+  0.5623413251903491,
+  1.0,
+  1.7782794100389228,
+  3.1622776601683795,
+  5.623413251903491,
+  10.0,
+  17.78279410038923,
+  31.622776601683793,
+  56.23413251903491,
+  100.0,
+  177.82794100389228,
+  316.22776601683796,
+  562.341325190349,
+  1000.0,
+  1778.2794100389228,
+  3162.2776601683795,
+  5623.413251903491,
+  10000.0,
+  17782.794100389227,
+  31622.776601683792,
+  56234.13251903491,
+  100000.0
+ ],
+ "sha256": {
+  "src/forecasting/models.py": "d8083e356d6836cc6ef0cf6c5e3ba3c868f6e122c4796c7991a8ce5f2a06176b",
+  "src/rtdata/vintages.py": "ce2ec1f145cf87b9d54ceef12c025a81d78062d941d6fa8b2b2e3b8524f7a604",
+  "src/rtdata/transforms.py": "f7627ae7a71eca519bdb38e5c79d0771bfc6eddf388d5854941e8e0ad3f823d1",
+  "src/rtdata/config.py": "4c84e46caaf24e673c8d1220def635b483b164495e9a1667a07f491b802a8e45",
+  "src/rtdata/build.py": "45decd60152745796bfbe941f4b8042a61d92aa40c0bb28aeb521e64de826fa1",
+  "src/rtdata/actuals.py": "d81460b988fcab48baa04ae6ceb7154a438e070ff03897840b95e273b6d3214a",
+  "src/rtdata/raw.py": "26e5af9ec4e419de68870424973fa90a0d28eaa0b8769954698a12247ea8aa64",
+  "data/built/content_hashes.json": "1b4e5ed8dc1b115d53725bd6372edc20b432fab331c8ccf6549ae0bd11960380",
+  "src/forecasting/scores.py": "2098ef53199de05a05cd773f78871e4abed6d7a009b3109df0515a2ca7923d62",
+  "src/rtdata/locked.py": "f7ea7a1c775d52c39473310335be6df5d96b3e4f90f5024c44f22db644efb819",
+  "results/development_forecasts.csv": "eb37c46fbb666956bf4808b3fc02af5cedc598d8b466a64f1c12780837b33163",
+  "results/development_scores.csv": "26f73dc7c1d08a86d3e30adf1a5fb8d798a41c9847b9b95016886d68ff547224"
+ }
+}

@@ -1,0 +1,217 @@
+period,release,horizon,group,model,n,rmse_real_time,rmse_hindsight,change_percent
+development,third,1,all,zero,375,7.845661,7.845661,0.0
+development,third,1,all,mean,375,7.54227,7.532123,-0.13454
+development,third,1,all,ar,375,7.13165,7.12762,-0.056501
+development,third,1,all,factor,375,6.926208,6.745364,-2.611008
+development,third,1,all,ridge,375,6.747522,6.61368,-1.983583
+development,third,1,all,enet,375,6.645062,6.597144,-0.721096
+development,third,1,all,forest,375,6.539097,6.456702,-1.26005
+development,third,1,all,boosting,375,6.74035,6.573135,-2.480813
+development,third,1,all,combination,375,6.655844,6.563798,-1.382928
+development,third,3,all,zero,373,5.69171,5.69171,0.0
+development,third,3,all,mean,373,5.242869,5.231186,-0.222835
+development,third,3,all,ar,373,4.739452,4.558487,-3.818266
+development,third,3,all,factor,373,4.524051,4.325985,-4.378072
+development,third,3,all,ridge,373,4.666816,4.520032,-3.145277
+development,third,3,all,enet,373,4.602214,4.513595,-1.925571
+development,third,3,all,forest,373,4.601978,4.520283,-1.775232
+development,third,3,all,boosting,373,4.754566,4.697416,-1.201992
+development,third,3,all,combination,373,4.47643,4.353202,-2.752823
+development,third,6,all,zero,370,4.997319,4.997319,0.0
+development,third,6,all,mean,370,4.510594,4.498505,-0.268022
+development,third,6,all,ar,370,4.227131,4.046285,-4.278215
+development,third,6,all,factor,370,4.206514,4.075625,-3.111584
+development,third,6,all,ridge,370,4.382627,4.305086,-1.769279
+development,third,6,all,enet,370,4.518893,4.565768,1.037317
+development,third,6,all,forest,370,4.517774,4.447447,-1.556678
+development,third,6,all,boosting,370,4.626725,4.615458,-0.243502
+development,third,6,all,combination,370,4.207449,4.126621,-1.921065
+development,third,12,all,zero,364,4.267248,4.267248,0.0
+development,third,12,all,mean,364,3.783149,3.767418,-0.415817
+development,third,12,all,ar,364,3.673321,3.595669,-2.11395
+development,third,12,all,factor,364,3.636911,3.596438,-1.112838
+development,third,12,all,ridge,364,3.815449,3.657872,-4.129975
+development,third,12,all,enet,364,3.93583,3.793714,-3.610825
+development,third,12,all,forest,364,3.985541,3.878332,-2.689938
+development,third,12,all,boosting,364,4.333122,4.245354,-2.025508
+development,third,12,all,combination,364,3.654346,3.565575,-2.429192
+development,latest,1,all,zero,375,7.829518,7.829518,0.0
+development,latest,1,all,mean,375,7.511914,7.503095,-0.117398
+development,latest,1,all,ar,375,7.125043,7.058381,-0.935604
+development,latest,1,all,factor,375,6.950094,6.803475,-2.109601
+development,latest,1,all,ridge,375,6.863056,6.680469,-2.660432
+development,latest,1,all,enet,375,6.792959,6.657322,-1.996726
+development,latest,1,all,forest,375,6.665175,6.489791,-2.631344
+development,latest,1,all,boosting,375,6.880185,6.574871,-4.437583
+development,latest,1,all,combination,375,6.729587,6.58016,-2.220444
+development,latest,3,all,zero,373,5.810437,5.810437,0.0
+development,latest,3,all,mean,373,5.406397,5.394715,-0.216077
+development,latest,3,all,ar,373,4.945646,4.647779,-6.022801
+development,latest,3,all,factor,373,4.791194,4.636567,-3.227328
+development,latest,3,all,ridge,373,4.924652,4.733408,-3.883416
+development,latest,3,all,enet,373,4.878,4.747803,-2.66907
+development,latest,3,all,forest,373,4.838396,4.691695,-3.032011
+development,latest,3,all,boosting,373,4.974156,4.868445,-2.125204
+development,latest,3,all,combination,373,4.720044,4.556855,-3.457353
+development,latest,6,all,zero,370,5.227243,5.227243,0.0
+development,latest,6,all,mean,370,4.826286,4.814655,-0.240988
+development,latest,6,all,ar,370,4.559239,4.337917,-4.854347
+development,latest,6,all,factor,370,4.594888,4.500149,-2.061846
+development,latest,6,all,ridge,370,4.715886,4.623057,-1.968416
+development,latest,6,all,enet,370,4.84046,4.868369,0.576588
+development,latest,6,all,forest,370,4.803351,4.706696,-2.012237
+development,latest,6,all,boosting,370,4.865238,4.847117,-0.372468
+development,latest,6,all,combination,370,4.538249,4.447986,-1.988928
+development,latest,12,all,zero,364,4.540593,4.540593,0.0
+development,latest,12,all,mean,364,4.176185,4.164375,-0.282794
+development,latest,12,all,ar,364,4.077904,3.983609,-2.312319
+development,latest,12,all,factor,364,4.086116,4.080284,-0.142724
+development,latest,12,all,ridge,364,4.207941,4.055412,-3.6248
+development,latest,12,all,enet,364,4.305087,4.157699,-3.423585
+development,latest,12,all,forest,364,4.35701,4.235079,-2.79849
+development,latest,12,all,boosting,364,4.591006,4.489561,-2.209655
+development,latest,12,all,combination,364,4.049794,3.960242,-2.21126
+test,third,1,all,zero,138,18.279082,18.279082,0.0
+test,third,1,all,mean,138,18.324477,18.319817,-0.02543
+test,third,1,all,ar,138,17.896827,17.942908,0.257481
+test,third,1,all,factor,138,17.293958,17.395311,0.586062
+test,third,1,all,ridge,138,17.170971,17.248756,0.453003
+test,third,1,all,enet,138,17.063237,16.920455,-0.83678
+test,third,1,all,forest,138,17.481158,17.517973,0.210597
+test,third,1,all,boosting,138,17.300454,17.41812,0.680129
+test,third,1,all,combination,138,17.339566,17.339301,-0.001528
+test,third,1,without 2020-03 to 2021-06,zero,122,6.540719,6.540719,0.0
+test,third,1,without 2020-03 to 2021-06,mean,122,6.497927,6.487537,-0.159901
+test,third,1,without 2020-03 to 2021-06,ar,122,6.915215,7.131077,3.121538
+test,third,1,without 2020-03 to 2021-06,factor,122,7.032022,7.257264,3.203088
+test,third,1,without 2020-03 to 2021-06,ridge,122,6.693003,6.722958,0.447565
+test,third,1,without 2020-03 to 2021-06,enet,122,6.602244,6.544544,-0.873951
+test,third,1,without 2020-03 to 2021-06,forest,122,6.613923,6.495557,-1.789658
+test,third,1,without 2020-03 to 2021-06,boosting,122,6.896556,6.961458,0.941086
+test,third,1,without 2020-03 to 2021-06,combination,122,6.518251,6.521342,0.047427
+test,third,3,all,zero,136,11.328473,11.328473,0.0
+test,third,3,all,mean,136,11.391342,11.382916,-0.073968
+test,third,3,all,ar,136,11.866218,11.894226,0.236033
+test,third,3,all,factor,136,11.67884,11.671023,-0.066933
+test,third,3,all,ridge,136,11.716304,11.588033,-1.094809
+test,third,3,all,enet,136,11.494029,11.396523,-0.848318
+test,third,3,all,forest,136,11.398407,11.417577,0.168181
+test,third,3,all,boosting,136,11.457707,11.425379,-0.282155
+test,third,3,all,combination,136,11.440549,11.39652,-0.384852
+test,third,3,without 2020-03 to 2021-06,zero,118,3.601577,3.601577,0.0
+test,third,3,without 2020-03 to 2021-06,mean,118,3.534061,3.516003,-0.510971
+test,third,3,without 2020-03 to 2021-06,ar,118,3.697743,3.712115,0.38869
+test,third,3,without 2020-03 to 2021-06,factor,118,3.533598,3.537692,0.11586
+test,third,3,without 2020-03 to 2021-06,ridge,118,3.615437,3.472829,-3.944433
+test,third,3,without 2020-03 to 2021-06,enet,118,3.592411,3.446952,-4.049081
+test,third,3,without 2020-03 to 2021-06,forest,118,3.651292,3.721069,1.911034
+test,third,3,without 2020-03 to 2021-06,boosting,118,3.911886,3.903824,-0.206073
+test,third,3,without 2020-03 to 2021-06,combination,118,3.37505,3.313689,-1.818067
+test,third,6,all,zero,133,6.878452,6.878452,0.0
+test,third,6,all,mean,133,6.988282,6.976533,-0.168117
+test,third,6,all,ar,133,7.413081,7.288267,-1.683703
+test,third,6,all,factor,133,7.239644,7.209398,-0.417778
+test,third,6,all,ridge,133,7.25949,7.143221,-1.601614
+test,third,6,all,enet,133,7.206799,7.116309,-1.255616
+test,third,6,all,forest,133,7.215679,7.213297,-0.033014
+test,third,6,all,boosting,133,7.442684,7.379739,-0.84574
+test,third,6,all,combination,133,7.082827,7.003271,-1.123216
+test,third,6,without 2020-03 to 2021-06,zero,112,2.651977,2.651977,0.0
+test,third,6,without 2020-03 to 2021-06,mean,112,2.623868,2.600229,-0.900909
+test,third,6,without 2020-03 to 2021-06,ar,112,2.585188,2.489494,-3.701622
+test,third,6,without 2020-03 to 2021-06,factor,112,2.504409,2.456438,-1.915445
+test,third,6,without 2020-03 to 2021-06,ridge,112,2.526417,2.419748,-4.22217
+test,third,6,without 2020-03 to 2021-06,enet,112,2.577792,2.518653,-2.294195
+test,third,6,without 2020-03 to 2021-06,forest,112,3.139999,3.126309,-0.435984
+test,third,6,without 2020-03 to 2021-06,boosting,112,3.546975,3.626687,2.247327
+test,third,6,without 2020-03 to 2021-06,combination,112,2.416641,2.352435,-2.656837
+test,third,12,all,zero,129,4.237424,4.237424,0.0
+test,third,12,all,mean,129,4.453284,4.439076,-0.319037
+test,third,12,all,ar,129,4.625393,4.523155,-2.210378
+test,third,12,all,factor,129,4.425557,4.389493,-0.814906
+test,third,12,all,ridge,129,4.308066,4.256299,-1.201609
+test,third,12,all,enet,129,4.346057,4.327455,-0.428027
+test,third,12,all,forest,129,4.357693,4.379308,0.49602
+test,third,12,all,boosting,129,4.364268,4.30716,-1.308542
+test,third,12,all,combination,129,4.186687,4.156568,-0.719385
+test,third,12,without 2020-03 to 2021-06,zero,102,2.06115,2.06115,0.0
+test,third,12,without 2020-03 to 2021-06,mean,102,2.215743,2.19192,-1.075175
+test,third,12,without 2020-03 to 2021-06,ar,102,2.202733,2.057285,-6.603064
+test,third,12,without 2020-03 to 2021-06,factor,102,2.061944,1.951937,-5.335113
+test,third,12,without 2020-03 to 2021-06,ridge,102,1.984129,1.931938,-2.630404
+test,third,12,without 2020-03 to 2021-06,enet,102,2.074735,2.058706,-0.772563
+test,third,12,without 2020-03 to 2021-06,forest,102,2.996096,2.872169,-4.136261
+test,third,12,without 2020-03 to 2021-06,boosting,102,3.11118,2.951525,-5.131673
+test,third,12,without 2020-03 to 2021-06,combination,102,1.970578,1.88939,-4.120001
+test,latest,1,all,zero,138,18.561555,18.561555,0.0
+test,latest,1,all,mean,138,18.740332,18.734049,-0.033526
+test,latest,1,all,ar,138,18.446699,18.402848,-0.23772
+test,latest,1,all,factor,138,17.932434,18.022965,0.504843
+test,latest,1,all,ridge,138,17.756287,17.842752,0.486957
+test,latest,1,all,enet,138,17.646827,17.518892,-0.724971
+test,latest,1,all,forest,138,18.011442,18.054155,0.237142
+test,latest,1,all,boosting,138,17.730469,17.85975,0.729149
+test,latest,1,all,combination,138,17.876951,17.868418,-0.047734
+test,latest,1,without 2020-03 to 2021-06,zero,122,6.44331,6.44331,0.0
+test,latest,1,without 2020-03 to 2021-06,mean,122,6.859453,6.84247,-0.247584
+test,latest,1,without 2020-03 to 2021-06,ar,122,7.221651,7.20305,-0.257573
+test,latest,1,without 2020-03 to 2021-06,factor,122,7.390028,7.565727,2.377516
+test,latest,1,without 2020-03 to 2021-06,ridge,122,7.027752,7.033956,0.088278
+test,latest,1,without 2020-03 to 2021-06,enet,122,6.984231,6.930718,-0.766198
+test,latest,1,without 2020-03 to 2021-06,forest,122,6.922292,6.780432,-2.049317
+test,latest,1,without 2020-03 to 2021-06,boosting,122,6.926562,6.984581,0.837619
+test,latest,1,without 2020-03 to 2021-06,combination,122,6.825469,6.778298,-0.691108
+test,latest,3,all,zero,136,11.057263,11.057263,0.0
+test,latest,3,all,mean,136,11.34399,11.332464,-0.101605
+test,latest,3,all,ar,136,11.903403,11.870437,-0.27695
+test,latest,3,all,factor,136,11.719749,11.701898,-0.152319
+test,latest,3,all,ridge,136,11.704,11.557762,-1.249465
+test,latest,3,all,enet,136,11.506032,11.389982,-1.0086
+test,latest,3,all,forest,136,11.408533,11.390868,-0.154835
+test,latest,3,all,boosting,136,11.408112,11.292998,-1.009051
+test,latest,3,all,combination,136,11.439608,11.362272,-0.67604
+test,latest,3,without 2020-03 to 2021-06,zero,118,3.325322,3.325322,0.0
+test,latest,3,without 2020-03 to 2021-06,mean,118,4.057137,4.030166,-0.664777
+test,latest,3,without 2020-03 to 2021-06,ar,118,4.165871,3.91913,-5.922909
+test,latest,3,without 2020-03 to 2021-06,factor,118,3.95644,3.909594,-1.184055
+test,latest,3,without 2020-03 to 2021-06,ridge,118,3.934916,3.723093,-5.383169
+test,latest,3,without 2020-03 to 2021-06,enet,118,4.026773,3.807984,-5.43338
+test,latest,3,without 2020-03 to 2021-06,forest,118,4.116871,4.054741,-1.509156
+test,latest,3,without 2020-03 to 2021-06,boosting,118,4.143129,3.877855,-6.402749
+test,latest,3,without 2020-03 to 2021-06,combination,118,3.812701,3.623451,-4.96367
+test,latest,6,all,zero,133,6.510805,6.510805,0.0
+test,latest,6,all,mean,133,6.975432,6.958891,-0.237126
+test,latest,6,all,ar,133,7.460937,7.268867,-2.574343
+test,latest,6,all,factor,133,7.277751,7.23148,-0.635782
+test,latest,6,all,ridge,133,7.219468,7.095608,-1.715633
+test,latest,6,all,enet,133,7.17388,7.068412,-1.470169
+test,latest,6,all,forest,133,7.168528,7.095721,-1.01565
+test,latest,6,all,boosting,133,7.262197,7.105013,-2.16441
+test,latest,6,all,combination,133,7.049473,6.929154,-1.706782
+test,latest,6,without 2020-03 to 2021-06,zero,112,2.331101,2.331101,0.0
+test,latest,6,without 2020-03 to 2021-06,mean,112,3.266991,3.236709,-0.926906
+test,latest,6,without 2020-03 to 2021-06,ar,112,3.208483,2.905047,-9.457292
+test,latest,6,without 2020-03 to 2021-06,factor,112,3.065507,2.959597,-3.454883
+test,latest,6,without 2020-03 to 2021-06,ridge,112,2.955679,2.809723,-4.938158
+test,latest,6,without 2020-03 to 2021-06,enet,112,3.057261,2.948289,-3.564371
+test,latest,6,without 2020-03 to 2021-06,forest,112,3.495326,3.324405,-4.889965
+test,latest,6,without 2020-03 to 2021-06,boosting,112,3.542267,3.415086,-3.590392
+test,latest,6,without 2020-03 to 2021-06,combination,112,2.897917,2.71492,-6.314766
+test,latest,12,all,zero,129,3.976213,3.976213,0.0
+test,latest,12,all,mean,129,4.694062,4.674294,-0.421122
+test,latest,12,all,ar,129,4.873444,4.735186,-2.836968
+test,latest,12,all,factor,129,4.650999,4.594504,-1.214686
+test,latest,12,all,ridge,129,4.440993,4.373362,-1.52288
+test,latest,12,all,enet,129,4.457831,4.421179,-0.822206
+test,latest,12,all,forest,129,4.415676,4.397433,-0.413131
+test,latest,12,all,boosting,129,4.406363,4.299053,-2.435341
+test,latest,12,all,combination,129,4.347877,4.289645,-1.339322
+test,latest,12,without 2020-03 to 2021-06,zero,102,1.809031,1.809031,0.0
+test,latest,12,without 2020-03 to 2021-06,mean,102,2.894818,2.868493,-0.909395
+test,latest,12,without 2020-03 to 2021-06,ar,102,2.886532,2.675938,-7.295758
+test,latest,12,without 2020-03 to 2021-06,factor,102,2.65518,2.529426,-4.736174
+test,latest,12,without 2020-03 to 2021-06,ridge,102,2.470529,2.38881,-3.307767
+test,latest,12,without 2020-03 to 2021-06,enet,102,2.549084,2.51184,-1.461073
+test,latest,12,without 2020-03 to 2021-06,forest,102,3.23443,3.076709,-4.876295
+test,latest,12,without 2020-03 to 2021-06,boosting,102,3.307813,3.085261,-6.728095
+test,latest,12,without 2020-03 to 2021-06,combination,102,2.508223,2.390388,-4.697963

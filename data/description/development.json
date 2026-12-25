@@ -1,0 +1,179 @@
+{
+  "units": "annualised percentage points, 1200/h x ln(IP[T+h]/IP[T])",
+  "period": "forecast dates 1983-07 to 2014-12",
+  "forecast_dates": 378,
+  "horizons": {
+    "1": {
+      "scored_forecast_dates": 375,
+      "first": "1983-07",
+      "last": "2014-09",
+      "unscored_at_the_end": 3,
+      "mean_third": 2.2776238020182062,
+      "std_third": 7.517815247655053,
+      "revision_first_to_third": {
+        "mean": 0.19647458178947008,
+        "mean_absolute": 2.5515736514020766,
+        "rms": 3.2901810201484043,
+        "correlation": 0.8992432183559393
+      },
+      "revision_third_to_latest": {
+        "mean": 0.09626533789360489,
+        "mean_absolute": 3.2427351289224244,
+        "rms": 4.083539308591545,
+        "correlation": 0.85125645596695
+      },
+      "opposite_signs_first_third": 0.088,
+      "first_or_third_exactly_zero": 0.13066666666666665,
+      "opposite_signs_third_latest": 0.104,
+      "share_positive_third": 0.648,
+      "share_target_month_in_recession": 0.09066666666666667,
+      "target_months_in_recession": 34
+    },
+    "3": {
+      "scored_forecast_dates": 373,
+      "first": "1983-07",
+      "last": "2014-07",
+      "unscored_at_the_end": 5,
+      "mean_third": 2.355666950018554,
+      "std_third": 5.188310685066564,
+      "revision_first_to_third": {
+        "mean": 0.2382140028956713,
+        "mean_absolute": 1.0265619953508058,
+        "rms": 1.3537339217449738,
+        "correlation": 0.9664927297589804
+      },
+      "revision_third_to_latest": {
+        "mean": -0.018570414213358775,
+        "mean_absolute": 1.9248509725698861,
+        "rms": 2.37710329337852,
+        "correlation": 0.8978505075851297
+      },
+      "opposite_signs_first_third": 0.04825737265415549,
+      "first_or_third_exactly_zero": 0.03753351206434316,
+      "opposite_signs_third_latest": 0.08310991957104558,
+      "share_positive_third": 0.7694369973190348,
+      "share_target_month_in_recession": 0.09115281501340483,
+      "target_months_in_recession": 34
+    },
+    "6": {
+      "scored_forecast_dates": 370,
+      "first": "1983-07",
+      "last": "2014-04",
+      "unscored_at_the_end": 8,
+      "mean_third": 2.3418399326739805,
+      "std_third": 4.42061053472896,
+      "revision_first_to_third": {
+        "mean": 0.13031625081586193,
+        "mean_absolute": 0.5396426970291736,
+        "rms": 0.7159609155127709,
+        "correlation": 0.9872275803073794
+      },
+      "revision_third_to_latest": {
+        "mean": -0.05083300907175395,
+        "mean_absolute": 1.5053203519498932,
+        "rms": 1.8288236861979275,
+        "correlation": 0.9213797750959524
+      },
+      "opposite_signs_first_third": 0.021621621621621623,
+      "first_or_third_exactly_zero": 0.008108108108108109,
+      "opposite_signs_third_latest": 0.08108108108108109,
+      "share_positive_third": 0.8081081081081081,
+      "share_target_month_in_recession": 0.0918918918918919,
+      "target_months_in_recession": 34
+    },
+    "12": {
+      "scored_forecast_dates": 364,
+      "first": "1983-07",
+      "last": "2013-10",
+      "unscored_at_the_end": 14,
+      "mean_third": 2.276440122930278,
+      "std_third": 3.6142930105006097,
+      "revision_first_to_third": {
+        "mean": 0.06202776126720322,
+        "mean_absolute": 0.277396900714438,
+        "rms": 0.37224971080788866,
+        "correlation": 0.9948340015478966
+      },
+      "revision_third_to_latest": {
+        "mean": -0.06613591659099283,
+        "mean_absolute": 1.185533563779821,
+        "rms": 1.4188786309469357,
+        "correlation": 0.9342883858933296
+      },
+      "opposite_signs_first_third": 0.019230769230769232,
+      "first_or_third_exactly_zero": 0.005494505494505495,
+      "opposite_signs_third_latest": 0.04120879120879121,
+      "share_positive_third": 0.8543956043956044,
+      "share_target_month_in_recession": 0.09340659340659341,
+      "target_months_in_recession": 34
+    }
+  },
+  "training_rows": [
+    {
+      "forecast_date": "1983-07",
+      "features": "long",
+      "n_features": 22,
+      "T": "1983-06",
+      "rows_h1": 182,
+      "first_row": "1968-04",
+      "rows_h3": 180,
+      "rows_h6": 177,
+      "rows_h12": 171
+    },
+    {
+      "forecast_date": "1983-07",
+      "features": "all",
+      "n_features": 22,
+      "T": "1983-06",
+      "rows_h1": 182,
+      "first_row": "1968-04",
+      "rows_h3": 180,
+      "rows_h6": 177,
+      "rows_h12": 171
+    },
+    {
+      "forecast_date": "1998-11",
+      "features": "long",
+      "n_features": 22,
+      "T": "1998-10",
+      "rows_h1": 366,
+      "first_row": "1968-04",
+      "rows_h3": 364,
+      "rows_h6": 361,
+      "rows_h12": 355
+    },
+    {
+      "forecast_date": "1998-11",
+      "features": "all",
+      "n_features": 29,
+      "T": "1998-10",
+      "rows_h1": 296,
+      "first_row": "1974-02",
+      "rows_h3": 294,
+      "rows_h6": 291,
+      "rows_h12": 285
+    },
+    {
+      "forecast_date": "2014-12",
+      "features": "long",
+      "n_features": 22,
+      "T": "2014-11",
+      "rows_h1": 559,
+      "first_row": "1968-04",
+      "rows_h3": 557,
+      "rows_h6": 554,
+      "rows_h12": 548
+    },
+    {
+      "forecast_date": "2014-12",
+      "features": "all",
+      "n_features": 29,
+      "T": "2014-11",
+      "rows_h1": 489,
+      "first_row": "1974-02",
+      "rows_h3": 487,
+      "rows_h6": 484,
+      "rows_h12": 478
+    }
+  ]
+}

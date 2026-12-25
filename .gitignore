@@ -1,0 +1,18 @@
+# Data: only the description, the checksums and small hand-made tables are tracked.
+data/*
+!data/README.md
+!data/manifest.json
+!data/nber_recessions.csv
+!data/description/
+
+# Editors, Python, secrets
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+
+# Forecasts per date, made again by run_experiment.py
+data/forecast_cache/
