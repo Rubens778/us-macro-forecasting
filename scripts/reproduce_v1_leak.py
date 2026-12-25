@@ -25,8 +25,8 @@ from sklearn.impute import SimpleImputer
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "local_v1" / "processed" / "model_dataset_monthly.csv"
-FEATURES = ROOT / "models" / "selected_features.txt"
-CONFIG = ROOT / "models" / "best_tree_configs.json"
+FEATURES = ROOT / "data" / "description" / "v1" / "selected_features.txt"
+CONFIG = ROOT / "data" / "description" / "v1" / "best_tree_configs.json"
 OUT = ROOT / "data" / "description" / "v1_leak.json"
 TOP_N, FIRST_TRAIN, FOLD, STEP = 40, 180, 24, 12
 
@@ -38,7 +38,7 @@ def forest_forecast(x_train, y_train, x_test, params, seed):
 
 
 def select(x, y, seed):
-    """The selection step of version 1 (src/feature_selection.py), on the rows it is given."""
+    """The selection step of version 1 (src/feature_selection.py in the tag pre-upgrade), on the rows it is given."""
     values = SimpleImputer(strategy="median").fit_transform(x)
     model = RandomForestRegressor(n_estimators=300, max_depth=8, min_samples_split=5,
                                   min_samples_leaf=5, random_state=seed, n_jobs=1)
